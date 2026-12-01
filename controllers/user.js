@@ -25,7 +25,7 @@ async function handleUserLogin(req,res){
         })
 
        const token= setUser(user)
-        res.cookie("token",token)
+        res.cookie("token",token)/*Login par cookie set hoti hai: controllers/user.js me login hone par user ka token browser cookie me save kiya jaata hai: */
        // return res.redirect("/")
      //  return res.json({token})
        
